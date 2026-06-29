@@ -1,0 +1,9 @@
+# Allow send-form.php to be called directly
+# Block direct access to composer files and vendor directory
+<FilesMatch "^(composer\.(json|lock)|\.env)$">
+    Require all denied
+</FilesMatch>
+
+<IfModule mod_autoindex.c>
+    Options -Indexes
+</IfModule>
