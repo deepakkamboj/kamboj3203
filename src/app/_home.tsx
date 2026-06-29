@@ -202,15 +202,15 @@ function AddressBanner() {
             </span>
             <span className="dot" />
             <span className="stat">
-              <Bath size={16} /> <strong>2.5</strong> baths
+              <Bath size={16} /> <strong>3</strong> baths
             </span>
             <span className="dot" />
             <span className="stat">
-              <Maximize size={16} /> <strong>2,540</strong> sq ft
+              <Maximize size={16} /> <strong>2,598</strong> sq ft
             </span>
             <span className="dot" />
             <span className="stat">
-              <Car size={16} /> <strong>2</strong> car garage
+              <Car size={16} /> <strong>3</strong> car garage
             </span>
           </div>
           <h1 className="rf-address">
@@ -228,9 +228,7 @@ function AddressBanner() {
           <ShieldCheck size={18} />
         </div>
         <div>
-          <strong>Please note:</strong> the detached third garage and adjoining workshop area are{" "}
-          <strong>not part of the rental</strong> and will remain closed off. The square footage of
-          the house and all features listed below are based on this fact.
+          <strong>Please note:</strong> Brookside Estates HOA dues are $200 every 6 months (tenant responsibility). All other terms are as listed.
         </div>
       </aside>
     </section>
@@ -240,11 +238,10 @@ function AddressBanner() {
 function KeyStats() {
   const items = [
     { icon: <Home size={18} />, v: "Single-family", l: "Type" },
-    { icon: <Calendar size={18} />, v: "2002", l: "Year built" },
-    { icon: <Ruler size={18} />, v: "6,098 sq ft", l: "Lot size" },
+    { icon: <Calendar size={18} />, v: "2010", l: "Year built" },
     { icon: <Layers size={18} />, v: "2 stories", l: "Levels" },
     { icon: <PawPrint size={18} />, v: "No pets", l: "Pet policy" },
-    { icon: <CircleParking size={18} />, v: "2 spaces", l: "Parking" },
+    { icon: <CircleParking size={18} />, v: "3 spaces", l: "Parking" },
   ];
   return (
     <section className="rf-section">
@@ -295,15 +292,14 @@ function About() {
             lighting, paint, and central A/C.
           </li>
           <li>
-            <CheckCircle2 size={14} /> Chef&rsquo;s kitchen with white shaker cabinets, quartz counters,
-            oversized island, and stainless appliances.
+            <CheckCircle2 size={14} /> New kitchen with modern appliances including gas stove, dishwasher, and refrigerator.
           </li>
           <li>
             <CheckCircle2 size={14} /> Expansive composite deck with pergola and fully-fenced private
             backyard.
           </li>
           <li>
-            <CheckCircle2 size={14} /> Whole-house standby generator for total peace of mind.
+            <CheckCircle2 size={14} /> High ceilings and lights in every room — bright and airy throughout.
           </li>
         </ul>
       </div>
@@ -321,8 +317,8 @@ function Renovations() {
     { icon: <Layers size={20} />, t: "New hard-solid floors", s: "Solid hardwood throughout main level" },
     {
       icon: <ChefHat size={20} />,
-      t: "All-new kitchen",
-      s: "Shaker cabinets, quartz, stainless appliances",
+      t: "New kitchen",
+      s: "Gas stove, dishwasher, refrigerator — all new",
     },
     {
       icon: <Bath size={20} />,
@@ -357,13 +353,13 @@ function Renovations() {
 function Highlights() {
   const items = [
     { icon: <Snowflake size={20} />, t: "Central A/C", s: "Forced-air heat + cool" },
-    { icon: <Wifi size={20} />, t: "Xfinity ready", s: "High-speed internet" },
-    { icon: <Flame size={20} />, t: "Whole-house generator", s: "Never lose power" },
+    { icon: <Wifi size={20} />, t: "Ziply Fiber", s: "High-speed fiber internet" },
     { icon: <WashingMachine size={20} />, t: "In-unit W/D", s: "Washer + dryer included" },
     { icon: <ShieldCheck size={20} />, t: "Fully fenced yard", s: "Pet & kid friendly" },
     { icon: <Tree size={20} />, t: "Pergola deck", s: "Outdoor entertaining" },
+    { icon: <Sun size={20} />, t: "High ceilings", s: "Light-filled rooms throughout" },
     { icon: <KeyRound size={20} />, t: "Smart locks", s: "Keyless entry" },
-    { icon: <Sun size={20} />, t: "Skylights", s: "Natural light throughout" },
+    { icon: <Sun size={20} />, t: "Lights in every room", s: "Full overhead lighting" },
   ];
   return (
     <section className="rf-section">
@@ -386,7 +382,7 @@ function Highlights() {
 function MoveIn() {
   const items = [
     { icon: <Calendar size={18} />, l: "Available", v: AVAILABLE_DATE },
-    { icon: <Clock size={18} />, l: "Lease term", v: `${LEASE_TERM_MONTHS} months minimum` },
+    { icon: <Clock size={18} />, l: "Lease term", v: "6–12 months" },
     { icon: <DollarSign size={18} />, l: "Security deposit", v: `$${SECURITY_DEPOSIT.toLocaleString()} (${SECURITY_DEPOSIT_MONTHS} months)` },
     { icon: <FileText size={18} />, l: "Application fee", v: "None" },
     { icon: <PawPrint size={18} />, l: "Pets", v: "No pets" },
@@ -417,10 +413,9 @@ const LOCATION_DATA: Record<string, { q: string; places: { name: string; meta: s
   Schools: {
     q: "schools near 3203 172nd St SE Bothell WA",
     places: [
-      { name: "Penny Creek Elementary", meta: "Public · PreK–5 · 0.4 mi · 6/10" },
-      { name: "Gateway Middle School", meta: "Public · 6–8 · 1.2 mi · 5/10" },
-      { name: "Cascade High School", meta: "Public · 9–12 · 2.8 mi · 7/10" },
-      { name: "Archbishop Murphy High School", meta: "Private · 9–12 · 1.6 mi" },
+      { name: "Cedar Wood Elementary", meta: "Public · PreK–5 · 0.2 mi · Everett SD" },
+      { name: "Heatherwood Middle School", meta: "Public · 6–8 · 2.2 mi · Everett SD" },
+      { name: "Jackson High School", meta: "Public · 9–12 · 2.4 mi · Everett SD" },
     ],
   },
   Places: {
@@ -767,10 +762,10 @@ function Schools() {
 function PublicFacts() {
   const rows = [
     ["Beds", "4", "Style", "Single-family residential"],
-    ["Baths", "2.5", "Year built", "2002"],
-    ["Living area", "2,540 sq ft", "County", "Snohomish"],
+    ["Baths", "3", "Year built", "2010"],
+    ["Living area", "2,598 sq ft", "County", "Snohomish"],
     ["Stories", "2", "APN", "—"],
-    ["Lot size", "—", "Building name", "—"],
+    ["Lot size", "4,620 sq ft", "Building name", "Brookside Estates"],
   ];
   return (
     <section className="rf-section">

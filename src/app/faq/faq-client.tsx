@@ -26,11 +26,11 @@ const QAS = [
   },
   {
     q: "Who pays utilities?",
-    a: "Tenant pays all utilities: electric (Snohomish PUD), gas (Puget Sound Energy), water/sewer/garbage (Silver Lake Water District), and internet (Xfinity ready).",
+    a: "Tenant pays all utilities: electric, gas (Puget Sound Energy), water/sewer/garbage, and internet. Ziply Fiber is available at this address.",
   },
   {
     q: "Is there parking?",
-    a: "Yes — an attached 2-car garage with built-in storage, plus driveway space for up to 3 vehicles. The detached third garage and workshop are not part of the rental.",
+    a: "Yes — a 3-car garage plus driveway space for additional vehicles.",
   },
   {
     q: "Is the home furnished?",

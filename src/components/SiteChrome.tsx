@@ -259,10 +259,12 @@ const PHOTO_TAGS: Record<number, string> = {
   15: "Backyard",
 };
 
+const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
 export const ALL_PHOTOS: { src: string; cat: string; alt: string }[] = Array.from(
   { length: 16 },
   (_, i) => {
-    const src = i === 0 ? "/photos/2521923_0.jpg" : `/photos/2521923_${i}_0.jpg`;
+    const src = i === 0 ? `${BASE_PATH}/photos/2521923_0.jpg` : `${BASE_PATH}/photos/2521923_${i}_0.jpg`;
     const cat = PHOTO_TAGS[i] ?? "Exterior";
     return { src, cat, alt: `${cat} — photo ${i + 1}` };
   },

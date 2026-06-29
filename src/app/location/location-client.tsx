@@ -17,25 +17,22 @@ import { TopNav, Footer, Crumbs } from "@/components/SiteChrome";
 type Place = { name: string; addr: string; dist: string; rating?: string; level?: string };
 const SCHOOLS: Place[] = [
   {
-    name: "Shelton View Elementary",
-    addr: "17203 15th Ave SE, Bothell",
-    dist: "0.6 mi",
-    rating: "8/10",
-    level: "PreK–5 · Northshore SD",
+    name: "Cedar Wood Elementary",
+    addr: "4200 172nd St SE, Bothell",
+    dist: "0.2 mi",
+    level: "PreK–5 · Everett SD",
   },
   {
-    name: "Canyon Park Middle School",
-    addr: "23723 25th Ave SE, Bothell",
-    dist: "1.4 mi",
-    rating: "7/10",
-    level: "6–8 · Northshore SD",
+    name: "Heatherwood Middle School",
+    addr: "15516 Holly Dr, Mill Creek",
+    dist: "2.2 mi",
+    level: "6–8 · Everett SD",
   },
   {
-    name: "Bothell High School",
-    addr: "9130 NE 180th St, Bothell",
-    dist: "2.5 mi",
-    rating: "8/10",
-    level: "9–12 · Northshore SD",
+    name: "Jackson High School",
+    addr: "1508 136th St SE, Mill Creek",
+    dist: "2.4 mi",
+    level: "9–12 · Everett SD",
   },
 ];
 const PARKS: Place[] = [

@@ -51,7 +51,7 @@ export default function VideoPage() {
             controls
             playsInline
             preload="metadata"
-            poster="/photos/og.jpg"
+            poster={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/photos/og.jpg`}
           />
         </div>
 

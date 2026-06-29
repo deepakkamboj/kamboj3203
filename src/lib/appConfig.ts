@@ -6,8 +6,8 @@ export const SECURITY_DEPOSIT_MONTHS = 2;
 export const SECURITY_DEPOSIT = MONTHLY_RENT * SECURITY_DEPOSIT_MONTHS;
 
 export const LEASE_TERM_MONTHS = 12;
-export const AVAILABLE_DATE = "July 1, 2026";
-export const AVAILABLE_ISO = "2026-07-01";
+export const AVAILABLE_DATE = "July 10, 2026";
+export const AVAILABLE_ISO = "2026-07-10";
 
 export const PROPERTY_ADDRESS = "3203 172nd St SE, Bothell, WA 98012";
 export const CONTACT_PHONE = "+14253657211";
