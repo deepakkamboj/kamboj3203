@@ -265,18 +265,12 @@ function About() {
         <Home size={20} /> About this rental
       </h2>
       <p className="rf-body">
-        Welcome to our home tucked into a quiet neighborhood in Bothell, WA. We&rsquo;re excited to
-        offer it as a long-term rental to a great family or professionals who&rsquo;ll love it as
-        much as we do. Bright, light-filled rooms with soaring cathedral
-        ceilings in the formal living and dining areas, gleaming hardwood floors, and an open-concept
-        layout designed for everyday living and entertaining. The chef&rsquo;s kitchen features white
-        shaker cabinetry, quartz countertops, mosaic tile backsplash, an oversized island, and
-        high-end stainless-steel appliances. The casual dining area overlooks the spacious family room
-        and flows seamlessly to the expansive composite deck with pergola and a peaceful, private
-        backyard. Upstairs offers a generous bonus/media room with built-ins, three bedrooms, a
-        remodeled bath, and a luxurious Primary Suite with dual sink vanity, soaking tub, oversized
-        walk-in shower, ceramic marble tile flooring, and walk-in closet. Please note: the detached
-        third garage and adjoining workshop area are not part of the rental and will remain closed off.
+        Welcome to this beautiful 4-bedroom, 3-bath home in the Brookside Estates community of Bothell,
+        WA. Built in 2010, this well-maintained home features high ceilings and lights in every room —
+        bright and airy throughout. The kitchen comes equipped with a gas stove, dishwasher, and
+        refrigerator. Washer and dryer are included. Enjoy the fully-fenced backyard, 3-car garage,
+        and a great neighborhood with a Neighborhood Watch program. Cedar Wood Elementary School is
+        just 0.2 miles away.
       </p>
       <div className="rf-key-things">
         <h3>
@@ -284,22 +278,19 @@ function About() {
         </h3>
         <ul className="rf-bullets">
           <li>
-            <CheckCircle2 size={14} /> Private cul-de-sac location with no through traffic — quiet
-            and safe for kids.
+            <CheckCircle2 size={14} /> 3-car garage plus driveway — plenty of parking.
           </li>
           <li>
-            <CheckCircle2 size={14} /> Completely remodeled: new windows, roof, millwork, doors,
-            lighting, paint, and central A/C.
+            <CheckCircle2 size={14} /> New kitchen: gas stove, dishwasher, and refrigerator all included.
           </li>
           <li>
-            <CheckCircle2 size={14} /> New kitchen with modern appliances including gas stove, dishwasher, and refrigerator.
-          </li>
-          <li>
-            <CheckCircle2 size={14} /> Expansive composite deck with pergola and fully-fenced private
-            backyard.
+            <CheckCircle2 size={14} /> Washer &amp; dryer included.
           </li>
           <li>
             <CheckCircle2 size={14} /> High ceilings and lights in every room — bright and airy throughout.
+          </li>
+          <li>
+            <CheckCircle2 size={14} /> Fully-fenced backyard, Neighborhood Watch, Ziply Fiber internet available.
           </li>
         </ul>
       </div>
@@ -307,56 +298,11 @@ function About() {
   );
 }
 
-function Renovations() {
-  const items = [
-    {
-      icon: <Home size={20} />,
-      t: "Brand-new roof",
-      s: "Architectural composition, full tear-off (2025)",
-    },
-    { icon: <Layers size={20} />, t: "New hard-solid floors", s: "Solid hardwood throughout main level" },
-    {
-      icon: <ChefHat size={20} />,
-      t: "New kitchen",
-      s: "Gas stove, dishwasher, refrigerator — all new",
-    },
-    {
-      icon: <Bath size={20} />,
-      t: "All-new bathrooms",
-      s: "Tile, vanities, fixtures — taken to the studs",
-    },
-    { icon: <Paintbrush size={20} />, t: "Fresh paint", s: "Interior + exterior, neutral palette" },
-    { icon: <Construction size={20} />, t: "New windows & doors", s: "Energy-efficient, double-pane" },
-  ];
-  return (
-    <section className="rf-section">
-      <h2 className="rf-h2">
-        <Sparkles size={20} /> Everything is new
-      </h2>
-      <p className="rf-muted" style={{ marginBottom: 14 }}>
-        We took this home down to the studs in the kitchen and baths and rebuilt with premium
-        finishes — roof, hard-solid floors, kitchen, and bathrooms are all new.
-      </p>
-      <div className="rf-highlights">
-        {items.map((i) => (
-          <div key={i.t} className="rf-highlight">
-            {i.icon}
-            <div className="rf-highlight-title">{i.t}</div>
-            <div className="rf-highlight-sub">{i.s}</div>
-          </div>
-        ))}
-      </div>
-    </section>
-  );
-}
-
 function Highlights() {
   const items = [
-    { icon: <Snowflake size={20} />, t: "Central A/C", s: "Forced-air heat + cool" },
     { icon: <Wifi size={20} />, t: "Ziply Fiber", s: "Fiber internet ~$40/month" },
     { icon: <WashingMachine size={20} />, t: "In-unit W/D", s: "Washer + dryer included" },
     { icon: <ShieldCheck size={20} />, t: "Fully fenced yard", s: "Pet & kid friendly" },
-    { icon: <Tree size={20} />, t: "Pergola deck", s: "Outdoor entertaining" },
     { icon: <Sun size={20} />, t: "High ceilings", s: "Light-filled rooms throughout" },
     { icon: <KeyRound size={20} />, t: "Smart locks", s: "Keyless entry" },
     { icon: <Sun size={20} />, t: "Lights in every room", s: "Full overhead lighting" },
@@ -555,9 +501,8 @@ const detailGroups = [
       {
         h: "Parking",
         items: [
-          "Attached 2-car garage (included)",
-          "Driveway parking for up to 3 vehicles",
-          "Detached 3rd garage & workshop NOT included — closed off",
+          "Attached 3-car garage",
+          "Driveway parking for additional vehicles",
         ],
       },
     ],
@@ -566,15 +511,10 @@ const detailGroups = [
     name: "Interior",
     icon: <Sofa size={16} />,
     sub: [
-      { h: "Bedrooms", items: ["4 bedrooms total", "All 4 bedrooms on upper level"] },
+      { h: "Bedrooms", items: ["4 bedrooms total"] },
       {
         h: "Bathrooms",
-        items: [
-          "2 full + 1 half bath",
-          "1 half bath on main level",
-          "2 full baths on upper level",
-          "2 bathtubs, 3 showers",
-        ],
+        items: ["3 full baths"],
       },
       {
         h: "Main level rooms",
@@ -598,33 +538,23 @@ const detailGroups = [
         ],
       },
       {
-        h: "Heating & cooling",
-        items: ["Forced-air heating", "Central A/C", "Natural gas + electric"],
+        h: "Heating",
+        items: ["Forced-air heating", "Natural gas"],
       },
       {
         h: "Interior features",
         items: [
-          "Ceiling fans",
-          "High-tech cabling",
-          "Walk-in pantry",
-          "Skylights",
-          "Vaulted ceilings",
+          "High ceilings",
+          "Lights in every room",
           "Walk-in closets",
-          "Wired for generator",
         ],
-      },
-      {
-        h: "Flooring",
-        items: ["Hardwood, ceramic tile, marble, carpet, polished concrete in flex space"],
       },
       {
         h: "Appliances included",
         items: [
           "Refrigerator",
-          "Stainless dishwasher",
-          "Microwave",
-          "Gas range / stove",
-          "Garbage disposal",
+          "Dishwasher",
+          "Gas stove / range",
           "Washer & dryer",
         ],
       },
@@ -636,24 +566,19 @@ const detailGroups = [
     sub: [
       {
         h: "Construction",
-        items: ["Cement plank, stone & wood siding", "Composition roof", "Built on lot, 2002"],
+        items: ["Built 2010", "Brookside Estates community"],
       },
       {
         h: "Lot",
         items: [
-          "6,098 sq ft (0.14 acres)",
-          "Cul-de-sac location",
+          "4,620 sq ft",
           "Paved street with sidewalk",
-          "Level topography",
         ],
       },
       {
         h: "Outdoor features",
         items: [
-          "Composite deck with pergola",
           "Fully-fenced backyard",
-          "Covered front porch",
-          "Patio area",
         ],
       },
     ],
@@ -662,22 +587,9 @@ const detailGroups = [
     name: "Utilities",
     icon: <Zap size={16} />,
     sub: [
-      {
-        h: "Water & sewer",
-        items: [
-          "Public water — Silver Lake Water District",
-          "Sewer connected — Silver Lake Water District",
-        ],
-      },
-      {
-        h: "Power",
-        items: ["Sno. Co. PUD", "Whole-house standby generator included"],
-      },
-      { h: "Internet & cable", items: ["Xfinity (high-speed cable + internet ready)"] },
-      {
-        h: "Estimated monthly utilities",
-        items: ["Electric ~$104/mo", "Gas ~$80/mo (seasonal)", "Water/sewer/garbage ~$120/mo"],
-      },
+      { h: "Water & sewer", items: ["Public water", "Sewer connected"] },
+      { h: "Power", items: ["Snohomish County PUD"] },
+      { h: "Internet", items: ["Ziply Fiber available (~$40/month)"] },
     ],
   },
   {
@@ -686,15 +598,15 @@ const detailGroups = [
     sub: [
       {
         h: "Schools (Everett SD)",
-        items: ["Penny Creek Elementary", "Gateway Middle School", "Cascade High School"],
+        items: ["Cedar Wood Elementary", "Heatherwood Middle School", "Jackson High School"],
       },
       {
         h: "Directions",
         items: [
-          "From I-5, exit 128th St SW east. 128th becomes 132nd. Right at Seattle Hill Rd, right at 137th SE, back to the cul-de-sac.",
+          "From I-405, take exit 26 (SR-527 / Bothell-Everett Hwy). Head east, turn onto 172nd St SE.",
         ],
       },
-      { h: "Community", items: ["Quiet Bothell neighborhood", "Bus line nearby", "HOA may apply"] },
+      { h: "Community", items: ["Brookside Estates HOA", "Neighborhood Watch", "Bus line nearby"] },
     ],
   },
 ];
@@ -730,9 +642,9 @@ function PropertyDetails() {
 
 function Schools() {
   const schools = [
-    { rating: "6", name: "Penny Creek Elementary", level: "Public · PreK–5 · Everett SD", dist: "0.4 mi" },
-    { rating: "5", name: "Gateway Middle School", level: "Public · 6–8 · Everett SD", dist: "1.2 mi" },
-    { rating: "7", name: "Cascade High School", level: "Public · 9–12 · Everett SD", dist: "2.8 mi" },
+    { rating: "—", name: "Cedar Wood Elementary", level: "Public · PreK–5 · Everett SD", dist: "0.2 mi" },
+    { rating: "—", name: "Heatherwood Middle School", level: "Public · 6–8 · Everett SD", dist: "2.2 mi" },
+    { rating: "—", name: "Jackson High School", level: "Public · 9–12 · Everett SD", dist: "2.4 mi" },
   ];
   return (
     <section className="rf-section">
@@ -892,7 +804,6 @@ export default function HomePage() {
             <AddressBanner />
             <KeyStats />
             <About />
-            <Renovations />
             <Highlights />
             <MoveIn />
             <Location />
