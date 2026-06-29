@@ -159,7 +159,7 @@ export default function LocationPage() {
           </h2>
           <p className="rf-body">
             This home sits in a quiet neighborhood in Bothell, WA — close to parks, great schools
-            (Northshore SD), and everyday conveniences. Commuters enjoy easy access to I-405 and
+            (Everett SD), and everyday conveniences. Commuters enjoy easy access to I-405 and
             SR-522, with Park &amp; Ride options nearby for express service to Seattle and Bellevue.
           </p>
         </section>
