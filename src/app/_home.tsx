@@ -353,7 +353,7 @@ function Renovations() {
 function Highlights() {
   const items = [
     { icon: <Snowflake size={20} />, t: "Central A/C", s: "Forced-air heat + cool" },
-    { icon: <Wifi size={20} />, t: "Ziply Fiber", s: "High-speed fiber internet" },
+    { icon: <Wifi size={20} />, t: "Ziply Fiber", s: "Fiber internet ~$40/month" },
     { icon: <WashingMachine size={20} />, t: "In-unit W/D", s: "Washer + dryer included" },
     { icon: <ShieldCheck size={20} />, t: "Fully fenced yard", s: "Pet & kid friendly" },
     { icon: <Tree size={20} />, t: "Pergola deck", s: "Outdoor entertaining" },

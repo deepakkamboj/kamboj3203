@@ -26,7 +26,7 @@ const QAS = [
   },
   {
     q: "Who pays utilities?",
-    a: "Tenant pays all utilities: electric, gas (Puget Sound Energy), water/sewer/garbage, and internet. Ziply Fiber is available at this address.",
+    a: "Tenant pays all utilities: electric, gas (Puget Sound Energy), water/sewer/garbage, and internet. Ziply Fiber is available at this address (~$40/month).",
   },
   {
     q: "Is there parking?",
